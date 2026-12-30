@@ -1,0 +1,25 @@
+# 1.04 | 29.12.2026
+## Neu
+* Läuft von selbst | Einmal patchen genügt. Danach sitzt das Programm neben der Uhr, du bleibst angemeldet, und es meldet sich nur, wenn es ein Update gibt.
+* Updates mit einem Klick | Klick auf die Meldung, und die neue Version wird geladen, geprüft und eingespielt.
+* Neuer Server | Unser Server steht jetzt im Rechenzentrum und ist rund um die Uhr da.
+* Neuer Name, neues Aussehen | Aus FIFA Online wird Bring Back Gaming, auf Deutsch und Englisch.
+* FIFA 12 repariert? | Setzt eine Reparatur das Spiel zurück, merkt das Programm es und bietet an, neu zu patchen.
+# 1.03 | 29.12.2026
+## FIFA WM 2010
+* Rot für den Torwart, auch online | Er fliegt wie offline vom Platz, auch mit Gelb-Rot.
+* Verletzungen, auch online | Nach einem schweren Foul kann ein Spieler online nicht mehr weiterspielen.
+* 30 Sekunden zum Wechseln | Online geht dafür das Pausenmenü auf. Es kostet keine deiner drei Pausen.
+## Online
+* Nur mit der neuesten Version | So spielen immer beide nach denselben Regeln.
+# 1.02 | 28.12.2026
+## FIFA WM 2010
+* Fallrückzieher für alle | Jeder Spieler kann sie jetzt, aus jeder Entfernung, aber nur ab und zu.
+## Anmeldung
+* Mit deinem Discord-Konto | Ein Klick, im Browser einmal zustimmen, fertig.
+# 1.01 | 28.12.2026
+## FIFA WM 2010
+* Echtes manuelles Schießen | Der Ball geht genau dahin, wohin du den Stick drückst.
+# 1.0 | 27.12.2026
+* Wieder online spielen | FIFA 12 und FIFA WM 2010 laufen über unseren eigenen Server.
+* Ein Konto für beide Spiele | Was du online erspielst, hängt an deinem Konto und nicht am PC.

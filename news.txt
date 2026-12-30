@@ -1,0 +1,25 @@
+# 1.04 | 29 December 2026
+## New
+* Runs by itself | Patch once and you're done. After that the program sits next to the clock, keeps you logged in and only speaks up when there is an update.
+* One-click updates | Click the notification and the new version is downloaded, verified and installed.
+* New server | Our server now runs in a data center, around the clock.
+* New name, new look | FIFA Online is now Bring Back Gaming, in English and German.
+* Repaired FIFA 12? | If a repair resets the game, the program notices and offers to patch it again.
+# 1.03 | 29 December 2026
+## 2010 FIFA World Cup
+* Red cards for goalkeepers, online too | They are sent off just like offline, including for a second yellow.
+* Injuries, online too | After a bad foul a player may be unable to continue in online matches.
+* 30 seconds to substitute | The pause menu opens for this online. It does not use up one of your three pauses.
+## Online
+* Latest version only | That way both players always play by the same rules.
+# 1.02 | 28 December 2026
+## 2010 FIFA World Cup
+* Bicycle kicks for everyone | Every player can do them now, from any distance, but only once in a while.
+## Login
+* With your Discord account | One click, approve once in your browser, done.
+# 1.01 | 28 December 2026
+## 2010 FIFA World Cup
+* True manual shooting | The ball goes exactly where you point the stick.
+# 1.0 | 27 December 2026
+* Play online again | FIFA 12 and the 2010 FIFA World Cup run on our own server.
+* One account for both games | Everything you earn online belongs to your account, not to your PC.
